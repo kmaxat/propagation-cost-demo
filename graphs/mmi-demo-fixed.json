@@ -1,0 +1,24 @@
+{
+  "cart.js": [
+    "pricing.js"
+  ],
+  "discount.js": [],
+  "errors.js": [],
+  "index.js": [
+    "cart.js",
+    "money.js",
+    "receipt.js"
+  ],
+  "money.js": [],
+  "pricing.js": [
+    "discount.js",
+    "errors.js",
+    "money.js",
+    "tax.js"
+  ],
+  "receipt.js": [
+    "cart.js",
+    "money.js"
+  ],
+  "tax.js": []
+}

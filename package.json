@@ -1,0 +1,11 @@
+{
+  "name": "propagation-cost-demo",
+  "version": "1.0.0",
+  "description": "Compute the propagation cost (MacCormack, Rusnak & Baldwin 2006) of JS/TS codebases from their madge import graphs",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test pc.test.mjs",
+    "analyze": "node analyze.mjs"
+  }
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "name": "express",
+    "ref": "v5.1.0",
+    "sha": "cd7d4397c398a3f3ecadeaf9ef6ac1377bd414c4",
+    "src": "lib",
+    "files": 6,
+    "edges": 6,
+    "visible": 14,
+    "pc": 0.3889,
+    "maxFanOut": 6
+  },
+  {
+    "name": "mmi-demo-broken",
+    "ref": "main",
+    "sha": "32816c757482ef30d9717322a1b93bb762546c3c",
+    "src": "broken/src",
+    "files": 8,
+    "edges": 16,
+    "visible": 37,
+    "pc": 0.5781,
+    "maxFanOut": 8
+  },
+  {
+    "name": "mmi-demo-fixed",
+    "ref": "main",
+    "sha": "32816c757482ef30d9717322a1b93bb762546c3c",
+    "src": "fixed/src",
+    "files": 8,
+    "edges": 10,
+    "visible": 30,
+    "pc": 0.4688,
+    "maxFanOut": 8
+  },
+  {
+    "name": "chalk",
+    "ref": "v5.4.1",
+    "sha": "5dbc1e2633f3874f43c144fa4919934bc934c495",
+    "src": "source",
+    "files": 10,
+    "edges": 7,
+    "visible": 19,
+    "pc": 0.19,
+    "maxFanOut": 4
+  },
+  {
+    "name": "redux",
+    "ref": "v5.0.1",
+    "sha": "50b010210df25c470386f7e39a9389a4a77b3842",
+    "src": "src",
+    "files": 17,
+    "edges": 38,
+    "visible": 66,
+    "pc": 0.2284,
+    "maxFanOut": 16
+  },
+  {
+    "name": "fastify",
+    "ref": "v5.4.0",
+    "sha": "0111d0a30052b060c79b534295e309513d74ebd6",
+    "src": "lib",
+    "files": 28,
+    "edges": 74,
+    "visible": 134,
+    "pc": 0.1709,
+    "maxFanOut": 19
+  },
+  {
+    "name": "axios",
+    "ref": "v1.10.0",
+    "sha": "73a836dae75f06055c24561d83cf4ca1c43e2854",
+    "src": "lib",
+    "files": 61,
+    "edges": 142,
+    "visible": 496,
+    "pc": 0.1333,
+    "maxFanOut": 54
+  },
+  {
+    "name": "vue-runtime-core",
+    "ref": "v3.5.13",
+    "sha": "6eb29d345aa73746207f80c89ee8b37ff7b949c9",
+    "src": "packages/runtime-core/src",
+    "files": 65,
+    "edges": 436,
+    "visible": 4033,
+    "pc": 0.9546,
+    "maxFanOut": 65
+  },
+  {
+    "name": "eslint",
+    "ref": "v9.0.0",
+    "sha": "e0cbc50179adac1670f4e0bd9093387a51f4f42a",
+    "src": "lib",
+    "files": 378,
+    "edges": 630,
+    "visible": 6793,
+    "pc": 0.0475,
+    "maxFanOut": 367
+  },
+  {
+    "name": "moment",
+    "ref": "2.30.1",
+    "sha": "485d9a7d709bd5f3869a7ad24630cf0746d072dc",
+    "src": "src",
+    "files": 446,
+    "edges": 1079,
+    "visible": 40949,
+    "pc": 0.2059,
+    "maxFanOut": 119
+  },
+  {
+    "name": "webpack",
+    "ref": "v5.99.9",
+    "sha": "6c9f912af2dfbb3e0e1a2a3ecdc3881c96363432",
+    "src": "lib",
+    "files": 620,
+    "edges": 2278,
+    "visible": 254135,
+    "pc": 0.6611,
+    "maxFanOut": 614
+  }
+]

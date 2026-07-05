@@ -1,0 +1,565 @@
+{
+  "apiAsyncComponent.ts": [
+    "apiDefineComponent.ts",
+    "component.ts",
+    "componentPublicInstance.ts",
+    "components/KeepAlive.ts",
+    "errorHandling.ts",
+    "helpers/useId.ts",
+    "hydrationStrategies.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "apiComputed.ts": [
+    "component.ts"
+  ],
+  "apiCreateApp.ts": [
+    "apiDefineComponent.ts",
+    "apiInject.ts",
+    "compat/global.ts",
+    "component.ts",
+    "componentEmits.ts",
+    "componentOptions.ts",
+    "componentProps.ts",
+    "componentPublicInstance.ts",
+    "devtools.ts",
+    "directives.ts",
+    "errorHandling.ts",
+    "hydration.ts",
+    "index.ts",
+    "renderer.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "apiDefineComponent.ts": [
+    "apiSetupHelpers.ts",
+    "component.ts",
+    "componentEmits.ts",
+    "componentOptions.ts",
+    "componentProps.ts",
+    "componentPublicInstance.ts",
+    "componentSlots.ts",
+    "directives.ts",
+    "vnode.ts"
+  ],
+  "apiInject.ts": [
+    "apiCreateApp.ts",
+    "component.ts",
+    "componentRenderContext.ts",
+    "warning.ts"
+  ],
+  "apiLifecycle.ts": [
+    "component.ts",
+    "componentPublicInstance.ts",
+    "components/KeepAlive.ts",
+    "enums.ts",
+    "errorHandling.ts",
+    "warning.ts"
+  ],
+  "apiSetupHelpers.ts": [
+    "component.ts",
+    "componentEmits.ts",
+    "componentOptions.ts",
+    "componentProps.ts",
+    "componentSlots.ts",
+    "warning.ts"
+  ],
+  "apiWatch.ts": [
+    "component.ts",
+    "componentOptions.ts",
+    "errorHandling.ts",
+    "helpers/useSsrContext.ts",
+    "renderer.ts",
+    "scheduler.ts",
+    "warning.ts"
+  ],
+  "compat/attrsFallthrough.ts": [
+    "compat/compatConfig.ts",
+    "component.ts"
+  ],
+  "compat/compatConfig.ts": [
+    "component.ts",
+    "warning.ts"
+  ],
+  "compat/component.ts": [
+    "compat/compatConfig.ts",
+    "compat/componentAsync.ts",
+    "compat/componentFunctional.ts",
+    "component.ts"
+  ],
+  "compat/componentAsync.ts": [
+    "apiAsyncComponent.ts",
+    "component.ts",
+    "vnode.ts"
+  ],
+  "compat/componentFunctional.ts": [
+    "compat/instanceListeners.ts",
+    "compat/renderFn.ts",
+    "component.ts",
+    "componentOptions.ts",
+    "componentSlots.ts"
+  ],
+  "compat/componentVModel.ts": [
+    "compat/compatConfig.ts",
+    "component.ts",
+    "errorHandling.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "compat/customDirective.ts": [
+    "compat/compatConfig.ts",
+    "component.ts",
+    "directives.ts"
+  ],
+  "compat/data.ts": [
+    "compat/compatConfig.ts"
+  ],
+  "compat/global.ts": [
+    "apiCreateApp.ts",
+    "compat/compatConfig.ts",
+    "compat/customDirective.ts",
+    "compat/globalConfig.ts",
+    "compat/instance.ts",
+    "component.ts",
+    "componentOptions.ts",
+    "componentPublicInstance.ts",
+    "devtools.ts",
+    "directives.ts",
+    "index.ts",
+    "renderer.ts",
+    "scheduler.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "compat/globalConfig.ts": [
+    "apiCreateApp.ts",
+    "compat/compatConfig.ts",
+    "compat/global.ts",
+    "componentOptions.ts"
+  ],
+  "compat/instance.ts": [
+    "compat/compatConfig.ts",
+    "compat/componentFunctional.ts",
+    "compat/instanceChildren.ts",
+    "compat/instanceEventEmitter.ts",
+    "compat/instanceListeners.ts",
+    "compat/renderFn.ts",
+    "compat/renderHelpers.ts",
+    "componentOptions.ts",
+    "componentPublicInstance.ts",
+    "componentSlots.ts",
+    "helpers/renderList.ts",
+    "helpers/resolveAssets.ts",
+    "vnode.ts"
+  ],
+  "compat/instanceChildren.ts": [
+    "compat/compatConfig.ts",
+    "component.ts",
+    "componentPublicInstance.ts",
+    "vnode.ts"
+  ],
+  "compat/instanceEventEmitter.ts": [
+    "compat/compatConfig.ts",
+    "component.ts",
+    "componentPublicInstance.ts",
+    "errorHandling.ts"
+  ],
+  "compat/instanceListeners.ts": [
+    "compat/compatConfig.ts",
+    "component.ts"
+  ],
+  "compat/props.ts": [
+    "apiInject.ts",
+    "compat/compatConfig.ts",
+    "component.ts",
+    "componentOptions.ts"
+  ],
+  "compat/renderFn.ts": [
+    "compat/compatConfig.ts",
+    "compat/componentVModel.ts",
+    "component.ts",
+    "componentRenderContext.ts",
+    "directives.ts",
+    "helpers/resolveAssets.ts",
+    "vnode.ts"
+  ],
+  "compat/renderHelpers.ts": [
+    "component.ts",
+    "componentSlots.ts",
+    "helpers/createSlots.ts",
+    "helpers/renderSlot.ts",
+    "helpers/toHandlers.ts",
+    "vnode.ts"
+  ],
+  "component.ts": [
+    "apiAsyncComponent.ts",
+    "apiCreateApp.ts",
+    "apiDefineComponent.ts",
+    "compat/compatConfig.ts",
+    "compat/renderFn.ts",
+    "componentEmits.ts",
+    "componentOptions.ts",
+    "componentProps.ts",
+    "componentPublicInstance.ts",
+    "componentRenderContext.ts",
+    "componentRenderUtils.ts",
+    "componentSlots.ts",
+    "components/BaseTransition.ts",
+    "components/KeepAlive.ts",
+    "components/Suspense.ts",
+    "components/Teleport.ts",
+    "directives.ts",
+    "enums.ts",
+    "errorHandling.ts",
+    "helpers/useId.ts",
+    "profiling.ts",
+    "renderer.ts",
+    "scheduler.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "componentEmits.ts": [
+    "apiCreateApp.ts",
+    "apiSetupHelpers.ts",
+    "compat/componentVModel.ts",
+    "compat/instanceEventEmitter.ts",
+    "component.ts",
+    "componentPublicInstance.ts",
+    "devtools.ts",
+    "errorHandling.ts",
+    "helpers/useModel.ts",
+    "warning.ts"
+  ],
+  "componentOptions.ts": [
+    "apiComputed.ts",
+    "apiCreateApp.ts",
+    "apiInject.ts",
+    "apiLifecycle.ts",
+    "apiSetupHelpers.ts",
+    "apiWatch.ts",
+    "compat/compatConfig.ts",
+    "compat/data.ts",
+    "component.ts",
+    "componentEmits.ts",
+    "componentProps.ts",
+    "componentPublicInstance.ts",
+    "componentSlots.ts",
+    "directives.ts",
+    "enums.ts",
+    "errorHandling.ts",
+    "helpers/useId.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "componentProps.ts": [
+    "apiCreateApp.ts",
+    "compat/attrsFallthrough.ts",
+    "compat/compatConfig.ts",
+    "compat/props.ts",
+    "component.ts",
+    "componentEmits.ts",
+    "internalObject.ts",
+    "warning.ts"
+  ],
+  "componentPublicInstance.ts": [
+    "apiWatch.ts",
+    "compat/instance.ts",
+    "component.ts",
+    "componentEmits.ts",
+    "componentOptions.ts",
+    "componentRenderContext.ts",
+    "componentRenderUtils.ts",
+    "componentSlots.ts",
+    "directives.ts",
+    "scheduler.ts",
+    "warning.ts"
+  ],
+  "componentRenderContext.ts": [
+    "component.ts",
+    "devtools.ts",
+    "vnode.ts"
+  ],
+  "componentRenderUtils.ts": [
+    "compat/compatConfig.ts",
+    "component.ts",
+    "componentEmits.ts",
+    "componentProps.ts",
+    "componentRenderContext.ts",
+    "components/BaseTransition.ts",
+    "errorHandling.ts",
+    "hmr.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "componentSlots.ts": [
+    "compat/compatConfig.ts",
+    "component.ts",
+    "componentRenderContext.ts",
+    "components/KeepAlive.ts",
+    "hmr.ts",
+    "internalObject.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "components/BaseTransition.ts": [
+    "apiLifecycle.ts",
+    "component.ts",
+    "components/KeepAlive.ts",
+    "components/Teleport.ts",
+    "errorHandling.ts",
+    "renderer.ts",
+    "scheduler.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "components/KeepAlive.ts": [
+    "apiAsyncComponent.ts",
+    "apiLifecycle.ts",
+    "apiWatch.ts",
+    "component.ts",
+    "componentPublicInstance.ts",
+    "components/BaseTransition.ts",
+    "components/Suspense.ts",
+    "devtools.ts",
+    "enums.ts",
+    "renderer.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "components/Suspense.ts": [
+    "component.ts",
+    "componentRenderUtils.ts",
+    "componentSlots.ts",
+    "errorHandling.ts",
+    "helpers/resolveAssets.ts",
+    "renderer.ts",
+    "scheduler.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "components/Teleport.ts": [
+    "component.ts",
+    "components/Suspense.ts",
+    "hmr.ts",
+    "renderer.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "customFormatter.ts": [
+    "component.ts",
+    "componentPublicInstance.ts"
+  ],
+  "devtools.ts": [
+    "apiCreateApp.ts",
+    "component.ts",
+    "vnode.ts"
+  ],
+  "directives.ts": [
+    "compat/customDirective.ts",
+    "component.ts",
+    "componentPublicInstance.ts",
+    "componentRenderContext.ts",
+    "errorHandling.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "enums.ts": [],
+  "errorHandling.ts": [
+    "component.ts",
+    "enums.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "featureFlags.ts": [],
+  "h.ts": [
+    "apiDefineComponent.ts",
+    "component.ts",
+    "componentEmits.ts",
+    "componentSlots.ts",
+    "components/Suspense.ts",
+    "components/Teleport.ts",
+    "vnode.ts"
+  ],
+  "helpers/createSlots.ts": [
+    "vnode.ts"
+  ],
+  "helpers/renderList.ts": [
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "helpers/renderSlot.ts": [
+    "apiAsyncComponent.ts",
+    "component.ts",
+    "componentRenderContext.ts",
+    "componentSlots.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "helpers/resolveAssets.ts": [
+    "component.ts",
+    "componentRenderContext.ts",
+    "directives.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "helpers/toHandlers.ts": [
+    "warning.ts"
+  ],
+  "helpers/useId.ts": [
+    "component.ts",
+    "warning.ts"
+  ],
+  "helpers/useModel.ts": [
+    "apiSetupHelpers.ts",
+    "apiWatch.ts",
+    "component.ts",
+    "componentProps.ts",
+    "warning.ts"
+  ],
+  "helpers/useSsrContext.ts": [
+    "apiInject.ts",
+    "warning.ts"
+  ],
+  "helpers/useTemplateRef.ts": [
+    "component.ts",
+    "warning.ts"
+  ],
+  "helpers/withMemo.ts": [
+    "vnode.ts"
+  ],
+  "hmr.ts": [
+    "component.ts",
+    "scheduler.ts"
+  ],
+  "hydration.ts": [
+    "apiAsyncComponent.ts",
+    "component.ts",
+    "componentRenderUtils.ts",
+    "components/Suspense.ts",
+    "components/Teleport.ts",
+    "directives.ts",
+    "renderer.ts",
+    "rendererTemplateRef.ts",
+    "scheduler.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "hydrationStrategies.ts": [
+    "hydration.ts"
+  ],
+  "index.ts": [
+    "apiAsyncComponent.ts",
+    "apiComputed.ts",
+    "apiCreateApp.ts",
+    "apiDefineComponent.ts",
+    "apiInject.ts",
+    "apiLifecycle.ts",
+    "apiSetupHelpers.ts",
+    "apiWatch.ts",
+    "compat/compatConfig.ts",
+    "compat/global.ts",
+    "compat/globalConfig.ts",
+    "component.ts",
+    "componentEmits.ts",
+    "componentOptions.ts",
+    "componentProps.ts",
+    "componentPublicInstance.ts",
+    "componentRenderContext.ts",
+    "componentRenderUtils.ts",
+    "componentSlots.ts",
+    "components/BaseTransition.ts",
+    "components/KeepAlive.ts",
+    "components/Suspense.ts",
+    "components/Teleport.ts",
+    "customFormatter.ts",
+    "devtools.ts",
+    "directives.ts",
+    "errorHandling.ts",
+    "h.ts",
+    "helpers/createSlots.ts",
+    "helpers/renderList.ts",
+    "helpers/renderSlot.ts",
+    "helpers/resolveAssets.ts",
+    "helpers/toHandlers.ts",
+    "helpers/useId.ts",
+    "helpers/useModel.ts",
+    "helpers/useSsrContext.ts",
+    "helpers/useTemplateRef.ts",
+    "helpers/withMemo.ts",
+    "hmr.ts",
+    "hydration.ts",
+    "hydrationStrategies.ts",
+    "renderer.ts",
+    "scheduler.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "internalObject.ts": [],
+  "profiling.ts": [
+    "component.ts",
+    "devtools.ts"
+  ],
+  "renderer.ts": [
+    "apiAsyncComponent.ts",
+    "apiCreateApp.ts",
+    "compat/compatConfig.ts",
+    "component.ts",
+    "componentProps.ts",
+    "componentRenderUtils.ts",
+    "componentSlots.ts",
+    "components/BaseTransition.ts",
+    "components/KeepAlive.ts",
+    "components/Suspense.ts",
+    "components/Teleport.ts",
+    "devtools.ts",
+    "directives.ts",
+    "featureFlags.ts",
+    "hmr.ts",
+    "hydration.ts",
+    "profiling.ts",
+    "rendererTemplateRef.ts",
+    "scheduler.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "rendererTemplateRef.ts": [
+    "apiAsyncComponent.ts",
+    "component.ts",
+    "components/Suspense.ts",
+    "errorHandling.ts",
+    "helpers/useTemplateRef.ts",
+    "renderer.ts",
+    "scheduler.ts",
+    "vnode.ts",
+    "warning.ts"
+  ],
+  "scheduler.ts": [
+    "component.ts",
+    "errorHandling.ts"
+  ],
+  "vnode.ts": [
+    "apiCreateApp.ts",
+    "compat/component.ts",
+    "compat/componentVModel.ts",
+    "compat/renderFn.ts",
+    "component.ts",
+    "componentPublicInstance.ts",
+    "componentRenderContext.ts",
+    "componentSlots.ts",
+    "components/BaseTransition.ts",
+    "components/Suspense.ts",
+    "components/Teleport.ts",
+    "directives.ts",
+    "errorHandling.ts",
+    "helpers/resolveAssets.ts",
+    "hmr.ts",
+    "internalObject.ts",
+    "renderer.ts",
+    "warning.ts"
+  ],
+  "warning.ts": [
+    "component.ts",
+    "errorHandling.ts",
+    "vnode.ts"
+  ]
+}

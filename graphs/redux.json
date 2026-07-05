@@ -1,0 +1,66 @@
+{
+  "applyMiddleware.ts": [
+    "compose.ts",
+    "types/middleware.ts",
+    "types/store.ts"
+  ],
+  "bindActionCreators.ts": [
+    "types/actions.ts",
+    "types/store.ts",
+    "utils/kindOf.ts"
+  ],
+  "combineReducers.ts": [
+    "types/actions.ts",
+    "types/reducers.ts",
+    "utils/actionTypes.ts",
+    "utils/isPlainObject.ts",
+    "utils/kindOf.ts",
+    "utils/warning.ts"
+  ],
+  "compose.ts": [],
+  "createStore.ts": [
+    "types/actions.ts",
+    "types/reducers.ts",
+    "types/store.ts",
+    "utils/actionTypes.ts",
+    "utils/isPlainObject.ts",
+    "utils/kindOf.ts",
+    "utils/symbol-observable.ts"
+  ],
+  "index.ts": [
+    "applyMiddleware.ts",
+    "bindActionCreators.ts",
+    "combineReducers.ts",
+    "compose.ts",
+    "createStore.ts",
+    "types/actions.ts",
+    "types/middleware.ts",
+    "types/reducers.ts",
+    "types/store.ts",
+    "utils/actionTypes.ts",
+    "utils/isAction.ts",
+    "utils/isPlainObject.ts"
+  ],
+  "types/actions.ts": [],
+  "types/middleware.ts": [
+    "types/store.ts"
+  ],
+  "types/reducers.ts": [
+    "types/actions.ts"
+  ],
+  "types/store.ts": [
+    "types/actions.ts",
+    "types/reducers.ts",
+    "utils/symbol-observable.ts"
+  ],
+  "utils/actionTypes.ts": [],
+  "utils/formatProdErrorMessage.ts": [],
+  "utils/isAction.ts": [
+    "types/actions.ts",
+    "utils/isPlainObject.ts"
+  ],
+  "utils/isPlainObject.ts": [],
+  "utils/kindOf.ts": [],
+  "utils/symbol-observable.ts": [],
+  "utils/warning.ts": []
+}

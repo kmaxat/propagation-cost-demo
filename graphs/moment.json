@@ -1,0 +1,1941 @@
+{
+  "lib/create/check-overflow.js": [
+    "lib/create/parsing-flags.js",
+    "lib/units/constants.js",
+    "lib/units/month.js"
+  ],
+  "lib/create/date-from-array.js": [],
+  "lib/create/from-anything.js": [
+    "lib/create/check-overflow.js",
+    "lib/create/from-array.js",
+    "lib/create/from-object.js",
+    "lib/create/from-string-and-array.js",
+    "lib/create/from-string-and-format.js",
+    "lib/create/from-string.js",
+    "lib/create/valid.js",
+    "lib/locale/locales.js",
+    "lib/moment/constructor.js",
+    "lib/utils/hooks.js",
+    "lib/utils/is-array.js",
+    "lib/utils/is-date.js",
+    "lib/utils/is-number.js",
+    "lib/utils/is-object-empty.js",
+    "lib/utils/is-object.js",
+    "lib/utils/is-undefined.js",
+    "lib/utils/map.js"
+  ],
+  "lib/create/from-array.js": [
+    "lib/create/date-from-array.js",
+    "lib/create/local.js",
+    "lib/create/parsing-flags.js",
+    "lib/units/constants.js",
+    "lib/units/week-calendar-utils.js",
+    "lib/units/year.js",
+    "lib/utils/defaults.js",
+    "lib/utils/hooks.js"
+  ],
+  "lib/create/from-object.js": [
+    "lib/create/from-array.js",
+    "lib/units/aliases.js",
+    "lib/utils/map.js"
+  ],
+  "lib/create/from-string-and-array.js": [
+    "lib/create/from-string-and-format.js",
+    "lib/create/parsing-flags.js",
+    "lib/create/valid.js",
+    "lib/moment/constructor.js",
+    "lib/utils/extend.js"
+  ],
+  "lib/create/from-string-and-format.js": [
+    "lib/create/check-overflow.js",
+    "lib/create/from-array.js",
+    "lib/create/from-string.js",
+    "lib/create/parsing-flags.js",
+    "lib/format/format.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js",
+    "lib/utils/hooks.js"
+  ],
+  "lib/create/from-string.js": [
+    "lib/create/date-from-array.js",
+    "lib/create/from-string-and-format.js",
+    "lib/create/parsing-flags.js",
+    "lib/units/day-of-week.js",
+    "lib/units/month.js",
+    "lib/utils/deprecate.js",
+    "lib/utils/hooks.js"
+  ],
+  "lib/create/local.js": [
+    "lib/create/from-anything.js"
+  ],
+  "lib/create/parsing-flags.js": [],
+  "lib/create/utc.js": [
+    "lib/create/from-anything.js"
+  ],
+  "lib/create/valid.js": [
+    "lib/create/parsing-flags.js",
+    "lib/create/utc.js",
+    "lib/utils/extend.js",
+    "lib/utils/some.js"
+  ],
+  "lib/duration/abs.js": [],
+  "lib/duration/add-subtract.js": [
+    "lib/duration/create.js"
+  ],
+  "lib/duration/as.js": [
+    "lib/duration/bubble.js",
+    "lib/units/aliases.js"
+  ],
+  "lib/duration/bubble.js": [
+    "lib/utils/abs-ceil.js",
+    "lib/utils/abs-floor.js"
+  ],
+  "lib/duration/clone.js": [
+    "lib/duration/create.js"
+  ],
+  "lib/duration/constructor.js": [
+    "lib/duration/valid.js",
+    "lib/locale/locales.js",
+    "lib/units/aliases.js"
+  ],
+  "lib/duration/create.js": [
+    "lib/create/local.js",
+    "lib/duration/constructor.js",
+    "lib/duration/valid.js",
+    "lib/units/constants.js",
+    "lib/units/offset.js",
+    "lib/utils/abs-round.js",
+    "lib/utils/has-own-prop.js",
+    "lib/utils/is-number.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/duration/duration.js": [
+    "lib/duration/constructor.js",
+    "lib/duration/create.js",
+    "lib/duration/humanize.js",
+    "lib/duration/prototype.js"
+  ],
+  "lib/duration/get.js": [
+    "lib/units/aliases.js",
+    "lib/utils/abs-floor.js"
+  ],
+  "lib/duration/humanize.js": [
+    "lib/duration/create.js"
+  ],
+  "lib/duration/iso-string.js": [
+    "lib/utils/abs-floor.js"
+  ],
+  "lib/duration/prototype.js": [
+    "lib/duration/abs.js",
+    "lib/duration/add-subtract.js",
+    "lib/duration/as.js",
+    "lib/duration/bubble.js",
+    "lib/duration/clone.js",
+    "lib/duration/constructor.js",
+    "lib/duration/get.js",
+    "lib/duration/humanize.js",
+    "lib/duration/iso-string.js",
+    "lib/duration/valid.js",
+    "lib/moment/locale.js",
+    "lib/utils/deprecate.js"
+  ],
+  "lib/duration/valid.js": [
+    "lib/duration/create.js",
+    "lib/utils/has-own-prop.js",
+    "lib/utils/index-of.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/format/format.js": [
+    "lib/utils/is-function.js",
+    "lib/utils/zero-fill.js"
+  ],
+  "lib/locale/base-config.js": [
+    "lib/locale/calendar.js",
+    "lib/locale/formats.js",
+    "lib/locale/invalid.js",
+    "lib/locale/ordinal.js",
+    "lib/locale/relative.js",
+    "lib/units/day-of-week.js",
+    "lib/units/hour.js",
+    "lib/units/month.js",
+    "lib/units/week.js"
+  ],
+  "lib/locale/calendar.js": [
+    "lib/utils/is-function.js"
+  ],
+  "lib/locale/constructor.js": [],
+  "lib/locale/en.js": [
+    "lib/locale/locales.js",
+    "lib/locale/prototype.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/locale/formats.js": [
+    "lib/format/format.js"
+  ],
+  "lib/locale/invalid.js": [],
+  "lib/locale/lists.js": [
+    "lib/create/utc.js",
+    "lib/locale/locales.js",
+    "lib/utils/is-number.js"
+  ],
+  "lib/locale/locale.js": [
+    "lib/locale/en.js",
+    "lib/locale/lists.js",
+    "lib/locale/locales.js",
+    "lib/locale/prototype.js",
+    "lib/utils/deprecate.js",
+    "lib/utils/hooks.js"
+  ],
+  "lib/locale/locales.js": [
+    "lib/locale/base-config.js",
+    "lib/locale/constructor.js",
+    "lib/locale/set.js",
+    "lib/utils/deprecate.js",
+    "lib/utils/is-array.js",
+    "lib/utils/is-undefined.js",
+    "lib/utils/keys.js"
+  ],
+  "lib/locale/ordinal.js": [],
+  "lib/locale/pre-post-format.js": [],
+  "lib/locale/prototype.js": [
+    "lib/locale/calendar.js",
+    "lib/locale/constructor.js",
+    "lib/locale/formats.js",
+    "lib/locale/invalid.js",
+    "lib/locale/ordinal.js",
+    "lib/locale/pre-post-format.js",
+    "lib/locale/relative.js",
+    "lib/locale/set.js",
+    "lib/units/day-of-week.js",
+    "lib/units/era.js",
+    "lib/units/hour.js",
+    "lib/units/month.js",
+    "lib/units/week.js"
+  ],
+  "lib/locale/relative.js": [
+    "lib/utils/is-function.js"
+  ],
+  "lib/locale/set.js": [
+    "lib/utils/extend.js",
+    "lib/utils/has-own-prop.js",
+    "lib/utils/is-function.js",
+    "lib/utils/is-object.js"
+  ],
+  "lib/moment/add-subtract.js": [
+    "lib/duration/create.js",
+    "lib/moment/get-set.js",
+    "lib/units/month.js",
+    "lib/utils/abs-round.js",
+    "lib/utils/deprecate.js",
+    "lib/utils/hooks.js"
+  ],
+  "lib/moment/calendar.js": [
+    "lib/create/local.js",
+    "lib/units/offset.js",
+    "lib/utils/hooks.js",
+    "lib/utils/is-calendar-spec.js",
+    "lib/utils/is-function.js",
+    "lib/utils/is-moment-input.js"
+  ],
+  "lib/moment/clone.js": [
+    "lib/moment/constructor.js"
+  ],
+  "lib/moment/compare.js": [
+    "lib/create/local.js",
+    "lib/moment/constructor.js",
+    "lib/units/aliases.js"
+  ],
+  "lib/moment/constructor.js": [
+    "lib/create/parsing-flags.js",
+    "lib/utils/hooks.js",
+    "lib/utils/is-undefined.js"
+  ],
+  "lib/moment/creation-data.js": [],
+  "lib/moment/diff.js": [
+    "lib/units/aliases.js",
+    "lib/units/offset.js",
+    "lib/utils/abs-floor.js"
+  ],
+  "lib/moment/format.js": [
+    "lib/format/format.js",
+    "lib/utils/hooks.js",
+    "lib/utils/is-function.js"
+  ],
+  "lib/moment/from.js": [
+    "lib/create/local.js",
+    "lib/duration/create.js",
+    "lib/moment/constructor.js"
+  ],
+  "lib/moment/get-set.js": [
+    "lib/units/aliases.js",
+    "lib/units/priorities.js",
+    "lib/units/year.js",
+    "lib/utils/hooks.js",
+    "lib/utils/is-function.js"
+  ],
+  "lib/moment/locale.js": [
+    "lib/locale/locales.js",
+    "lib/utils/deprecate.js"
+  ],
+  "lib/moment/min-max.js": [
+    "lib/create/local.js",
+    "lib/create/valid.js",
+    "lib/utils/deprecate.js",
+    "lib/utils/is-array.js"
+  ],
+  "lib/moment/moment.js": [
+    "lib/create/local.js",
+    "lib/create/utc.js",
+    "lib/create/valid.js",
+    "lib/moment/constructor.js",
+    "lib/moment/min-max.js",
+    "lib/moment/now.js",
+    "lib/moment/prototype.js"
+  ],
+  "lib/moment/now.js": [],
+  "lib/moment/prototype.js": [
+    "lib/moment/add-subtract.js",
+    "lib/moment/calendar.js",
+    "lib/moment/clone.js",
+    "lib/moment/compare.js",
+    "lib/moment/constructor.js",
+    "lib/moment/creation-data.js",
+    "lib/moment/diff.js",
+    "lib/moment/format.js",
+    "lib/moment/from.js",
+    "lib/moment/get-set.js",
+    "lib/moment/locale.js",
+    "lib/moment/min-max.js",
+    "lib/moment/start-end-of.js",
+    "lib/moment/to-type.js",
+    "lib/moment/to.js",
+    "lib/moment/valid.js",
+    "lib/units/day-of-month.js",
+    "lib/units/day-of-week.js",
+    "lib/units/day-of-year.js",
+    "lib/units/era.js",
+    "lib/units/hour.js",
+    "lib/units/millisecond.js",
+    "lib/units/minute.js",
+    "lib/units/month.js",
+    "lib/units/offset.js",
+    "lib/units/quarter.js",
+    "lib/units/second.js",
+    "lib/units/timezone.js",
+    "lib/units/week-year.js",
+    "lib/units/week.js",
+    "lib/units/year.js",
+    "lib/utils/deprecate.js"
+  ],
+  "lib/moment/start-end-of.js": [
+    "lib/units/aliases.js",
+    "lib/utils/hooks.js"
+  ],
+  "lib/moment/to-type.js": [],
+  "lib/moment/to.js": [
+    "lib/create/local.js",
+    "lib/duration/create.js",
+    "lib/moment/constructor.js"
+  ],
+  "lib/moment/valid.js": [
+    "lib/create/parsing-flags.js",
+    "lib/create/valid.js",
+    "lib/utils/extend.js"
+  ],
+  "lib/parse/regex.js": [
+    "lib/utils/has-own-prop.js",
+    "lib/utils/is-function.js"
+  ],
+  "lib/parse/token.js": [
+    "lib/utils/has-own-prop.js",
+    "lib/utils/is-number.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/aliases.js": [
+    "lib/utils/has-own-prop.js"
+  ],
+  "lib/units/constants.js": [],
+  "lib/units/day-of-month.js": [
+    "lib/format/format.js",
+    "lib/moment/get-set.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/day-of-week.js": [
+    "lib/create/parsing-flags.js",
+    "lib/create/utc.js",
+    "lib/format/format.js",
+    "lib/moment/get-set.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/utils/has-own-prop.js",
+    "lib/utils/index-of.js",
+    "lib/utils/is-array.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/day-of-year.js": [
+    "lib/format/format.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/era.js": [
+    "lib/create/parsing-flags.js",
+    "lib/format/format.js",
+    "lib/locale/locales.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js",
+    "lib/utils/has-own-prop.js",
+    "lib/utils/hooks.js"
+  ],
+  "lib/units/hour.js": [
+    "lib/create/parsing-flags.js",
+    "lib/format/format.js",
+    "lib/moment/get-set.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js",
+    "lib/utils/to-int.js",
+    "lib/utils/zero-fill.js"
+  ],
+  "lib/units/millisecond.js": [
+    "lib/format/format.js",
+    "lib/moment/get-set.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/minute.js": [
+    "lib/format/format.js",
+    "lib/moment/get-set.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js"
+  ],
+  "lib/units/month.js": [
+    "lib/create/parsing-flags.js",
+    "lib/create/utc.js",
+    "lib/format/format.js",
+    "lib/moment/get-set.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js",
+    "lib/utils/has-own-prop.js",
+    "lib/utils/hooks.js",
+    "lib/utils/index-of.js",
+    "lib/utils/is-array.js",
+    "lib/utils/is-leap-year.js",
+    "lib/utils/is-number.js",
+    "lib/utils/mod.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/offset.js": [
+    "lib/create/from-anything.js",
+    "lib/create/local.js",
+    "lib/create/utc.js",
+    "lib/duration/create.js",
+    "lib/format/format.js",
+    "lib/moment/add-subtract.js",
+    "lib/moment/constructor.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/utils/compare-arrays.js",
+    "lib/utils/hooks.js",
+    "lib/utils/is-date.js",
+    "lib/utils/is-undefined.js",
+    "lib/utils/to-int.js",
+    "lib/utils/zero-fill.js"
+  ],
+  "lib/units/priorities.js": [
+    "lib/utils/has-own-prop.js"
+  ],
+  "lib/units/quarter.js": [
+    "lib/format/format.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/second.js": [
+    "lib/format/format.js",
+    "lib/moment/get-set.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js"
+  ],
+  "lib/units/timestamp.js": [
+    "lib/format/format.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/timezone.js": [
+    "lib/format/format.js"
+  ],
+  "lib/units/units.js": [
+    "lib/units/aliases.js",
+    "lib/units/day-of-month.js",
+    "lib/units/day-of-week.js",
+    "lib/units/day-of-year.js",
+    "lib/units/hour.js",
+    "lib/units/millisecond.js",
+    "lib/units/minute.js",
+    "lib/units/month.js",
+    "lib/units/offset.js",
+    "lib/units/quarter.js",
+    "lib/units/second.js",
+    "lib/units/timestamp.js",
+    "lib/units/timezone.js",
+    "lib/units/week-year.js",
+    "lib/units/week.js",
+    "lib/units/year.js"
+  ],
+  "lib/units/week-calendar-utils.js": [
+    "lib/create/date-from-array.js",
+    "lib/units/year.js"
+  ],
+  "lib/units/week-year.js": [
+    "lib/create/date-from-array.js",
+    "lib/format/format.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/week-calendar-utils.js",
+    "lib/utils/hooks.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/week.js": [
+    "lib/format/format.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/week-calendar-utils.js",
+    "lib/utils/to-int.js"
+  ],
+  "lib/units/year.js": [
+    "lib/format/format.js",
+    "lib/moment/get-set.js",
+    "lib/parse/regex.js",
+    "lib/parse/token.js",
+    "lib/units/constants.js",
+    "lib/utils/hooks.js",
+    "lib/utils/is-leap-year.js",
+    "lib/utils/to-int.js",
+    "lib/utils/zero-fill.js"
+  ],
+  "lib/utils/abs-ceil.js": [],
+  "lib/utils/abs-floor.js": [],
+  "lib/utils/abs-round.js": [],
+  "lib/utils/compare-arrays.js": [
+    "lib/utils/to-int.js"
+  ],
+  "lib/utils/defaults.js": [],
+  "lib/utils/deprecate.js": [
+    "lib/utils/extend.js",
+    "lib/utils/has-own-prop.js",
+    "lib/utils/hooks.js"
+  ],
+  "lib/utils/extend.js": [
+    "lib/utils/has-own-prop.js"
+  ],
+  "lib/utils/has-own-prop.js": [],
+  "lib/utils/hooks.js": [],
+  "lib/utils/index-of.js": [],
+  "lib/utils/is-array.js": [],
+  "lib/utils/is-calendar-spec.js": [
+    "lib/utils/has-own-prop.js",
+    "lib/utils/is-object-empty.js",
+    "lib/utils/is-object.js"
+  ],
+  "lib/utils/is-date.js": [],
+  "lib/utils/is-function.js": [],
+  "lib/utils/is-leap-year.js": [],
+  "lib/utils/is-moment-input.js": [
+    "lib/moment/constructor.js",
+    "lib/utils/has-own-prop.js",
+    "lib/utils/is-array.js",
+    "lib/utils/is-date.js",
+    "lib/utils/is-number.js",
+    "lib/utils/is-object-empty.js",
+    "lib/utils/is-object.js",
+    "lib/utils/is-string.js"
+  ],
+  "lib/utils/is-number.js": [],
+  "lib/utils/is-object-empty.js": [
+    "lib/utils/has-own-prop.js"
+  ],
+  "lib/utils/is-object.js": [],
+  "lib/utils/is-string.js": [],
+  "lib/utils/is-undefined.js": [],
+  "lib/utils/keys.js": [
+    "lib/utils/has-own-prop.js"
+  ],
+  "lib/utils/map.js": [],
+  "lib/utils/mod.js": [],
+  "lib/utils/some.js": [],
+  "lib/utils/to-int.js": [
+    "lib/utils/abs-floor.js"
+  ],
+  "lib/utils/zero-fill.js": [],
+  "locale/af.js": [
+    "moment.js"
+  ],
+  "locale/ar-dz.js": [
+    "moment.js"
+  ],
+  "locale/ar-kw.js": [
+    "moment.js"
+  ],
+  "locale/ar-ly.js": [
+    "moment.js"
+  ],
+  "locale/ar-ma.js": [
+    "moment.js"
+  ],
+  "locale/ar-ps.js": [
+    "moment.js"
+  ],
+  "locale/ar-sa.js": [
+    "moment.js"
+  ],
+  "locale/ar-tn.js": [
+    "moment.js"
+  ],
+  "locale/ar.js": [
+    "moment.js"
+  ],
+  "locale/az.js": [
+    "moment.js"
+  ],
+  "locale/be.js": [
+    "moment.js"
+  ],
+  "locale/bg.js": [
+    "moment.js"
+  ],
+  "locale/bm.js": [
+    "moment.js"
+  ],
+  "locale/bn-bd.js": [
+    "moment.js"
+  ],
+  "locale/bn.js": [
+    "moment.js"
+  ],
+  "locale/bo.js": [
+    "moment.js"
+  ],
+  "locale/br.js": [
+    "moment.js"
+  ],
+  "locale/bs.js": [
+    "moment.js"
+  ],
+  "locale/ca.js": [
+    "moment.js"
+  ],
+  "locale/cs.js": [
+    "moment.js"
+  ],
+  "locale/cv.js": [
+    "moment.js"
+  ],
+  "locale/cy.js": [
+    "moment.js"
+  ],
+  "locale/da.js": [
+    "moment.js"
+  ],
+  "locale/de-at.js": [
+    "moment.js"
+  ],
+  "locale/de-ch.js": [
+    "moment.js"
+  ],
+  "locale/de.js": [
+    "moment.js"
+  ],
+  "locale/dv.js": [
+    "moment.js"
+  ],
+  "locale/el.js": [
+    "moment.js"
+  ],
+  "locale/en-au.js": [
+    "moment.js"
+  ],
+  "locale/en-ca.js": [
+    "moment.js"
+  ],
+  "locale/en-gb.js": [
+    "moment.js"
+  ],
+  "locale/en-ie.js": [
+    "moment.js"
+  ],
+  "locale/en-il.js": [
+    "moment.js"
+  ],
+  "locale/en-in.js": [
+    "moment.js"
+  ],
+  "locale/en-nz.js": [
+    "moment.js"
+  ],
+  "locale/en-sg.js": [
+    "moment.js"
+  ],
+  "locale/eo.js": [
+    "moment.js"
+  ],
+  "locale/es-do.js": [
+    "moment.js"
+  ],
+  "locale/es-mx.js": [
+    "moment.js"
+  ],
+  "locale/es-us.js": [
+    "moment.js"
+  ],
+  "locale/es.js": [
+    "moment.js"
+  ],
+  "locale/et.js": [
+    "moment.js"
+  ],
+  "locale/eu.js": [
+    "moment.js"
+  ],
+  "locale/fa.js": [
+    "moment.js"
+  ],
+  "locale/fi.js": [
+    "moment.js"
+  ],
+  "locale/fil.js": [
+    "moment.js"
+  ],
+  "locale/fo.js": [
+    "moment.js"
+  ],
+  "locale/fr-ca.js": [
+    "moment.js"
+  ],
+  "locale/fr-ch.js": [
+    "moment.js"
+  ],
+  "locale/fr.js": [
+    "moment.js"
+  ],
+  "locale/fy.js": [
+    "moment.js"
+  ],
+  "locale/ga.js": [
+    "moment.js"
+  ],
+  "locale/gd.js": [
+    "moment.js"
+  ],
+  "locale/gl.js": [
+    "moment.js"
+  ],
+  "locale/gom-deva.js": [
+    "moment.js"
+  ],
+  "locale/gom-latn.js": [
+    "moment.js"
+  ],
+  "locale/gu.js": [
+    "moment.js"
+  ],
+  "locale/he.js": [
+    "moment.js"
+  ],
+  "locale/hi.js": [
+    "moment.js"
+  ],
+  "locale/hr.js": [
+    "moment.js"
+  ],
+  "locale/hu.js": [
+    "moment.js"
+  ],
+  "locale/hy-am.js": [
+    "moment.js"
+  ],
+  "locale/id.js": [
+    "moment.js"
+  ],
+  "locale/is.js": [
+    "moment.js"
+  ],
+  "locale/it-ch.js": [
+    "moment.js"
+  ],
+  "locale/it.js": [
+    "moment.js"
+  ],
+  "locale/ja.js": [
+    "moment.js"
+  ],
+  "locale/jv.js": [
+    "moment.js"
+  ],
+  "locale/ka.js": [
+    "moment.js"
+  ],
+  "locale/kk.js": [
+    "moment.js"
+  ],
+  "locale/km.js": [
+    "moment.js"
+  ],
+  "locale/kn.js": [
+    "moment.js"
+  ],
+  "locale/ko.js": [
+    "moment.js"
+  ],
+  "locale/ku-kmr.js": [
+    "moment.js"
+  ],
+  "locale/ku.js": [
+    "moment.js"
+  ],
+  "locale/ky.js": [
+    "moment.js"
+  ],
+  "locale/lb.js": [
+    "moment.js"
+  ],
+  "locale/lo.js": [
+    "moment.js"
+  ],
+  "locale/lt.js": [
+    "moment.js"
+  ],
+  "locale/lv.js": [
+    "moment.js"
+  ],
+  "locale/me.js": [
+    "moment.js"
+  ],
+  "locale/mi.js": [
+    "moment.js"
+  ],
+  "locale/mk.js": [
+    "moment.js"
+  ],
+  "locale/ml.js": [
+    "moment.js"
+  ],
+  "locale/mn.js": [
+    "moment.js"
+  ],
+  "locale/mr.js": [
+    "moment.js"
+  ],
+  "locale/ms-my.js": [
+    "moment.js"
+  ],
+  "locale/ms.js": [
+    "moment.js"
+  ],
+  "locale/mt.js": [
+    "moment.js"
+  ],
+  "locale/my.js": [
+    "moment.js"
+  ],
+  "locale/nb.js": [
+    "moment.js"
+  ],
+  "locale/ne.js": [
+    "moment.js"
+  ],
+  "locale/nl-be.js": [
+    "moment.js"
+  ],
+  "locale/nl.js": [
+    "moment.js"
+  ],
+  "locale/nn.js": [
+    "moment.js"
+  ],
+  "locale/oc-lnc.js": [
+    "moment.js"
+  ],
+  "locale/pa-in.js": [
+    "moment.js"
+  ],
+  "locale/pl.js": [
+    "moment.js"
+  ],
+  "locale/pt-br.js": [
+    "moment.js"
+  ],
+  "locale/pt.js": [
+    "moment.js"
+  ],
+  "locale/ro.js": [
+    "moment.js"
+  ],
+  "locale/ru.js": [
+    "moment.js"
+  ],
+  "locale/sd.js": [
+    "moment.js"
+  ],
+  "locale/se.js": [
+    "moment.js"
+  ],
+  "locale/si.js": [
+    "moment.js"
+  ],
+  "locale/sk.js": [
+    "moment.js"
+  ],
+  "locale/sl.js": [
+    "moment.js"
+  ],
+  "locale/sq.js": [
+    "moment.js"
+  ],
+  "locale/sr-cyrl.js": [
+    "moment.js"
+  ],
+  "locale/sr.js": [
+    "moment.js"
+  ],
+  "locale/ss.js": [
+    "moment.js"
+  ],
+  "locale/sv.js": [
+    "moment.js"
+  ],
+  "locale/sw.js": [
+    "moment.js"
+  ],
+  "locale/ta.js": [
+    "moment.js"
+  ],
+  "locale/te.js": [
+    "moment.js"
+  ],
+  "locale/tet.js": [
+    "moment.js"
+  ],
+  "locale/tg.js": [
+    "moment.js"
+  ],
+  "locale/th.js": [
+    "moment.js"
+  ],
+  "locale/tk.js": [
+    "moment.js"
+  ],
+  "locale/tl-ph.js": [
+    "moment.js"
+  ],
+  "locale/tlh.js": [
+    "moment.js"
+  ],
+  "locale/tr.js": [
+    "moment.js"
+  ],
+  "locale/tzl.js": [
+    "moment.js"
+  ],
+  "locale/tzm-latn.js": [
+    "moment.js"
+  ],
+  "locale/tzm.js": [
+    "moment.js"
+  ],
+  "locale/ug-cn.js": [
+    "moment.js"
+  ],
+  "locale/uk.js": [
+    "moment.js"
+  ],
+  "locale/ur.js": [
+    "moment.js"
+  ],
+  "locale/uz-latn.js": [
+    "moment.js"
+  ],
+  "locale/uz.js": [
+    "moment.js"
+  ],
+  "locale/vi.js": [
+    "moment.js"
+  ],
+  "locale/x-pseudo.js": [
+    "moment.js"
+  ],
+  "locale/yo.js": [
+    "moment.js"
+  ],
+  "locale/zh-cn.js": [
+    "moment.js"
+  ],
+  "locale/zh-hk.js": [
+    "moment.js"
+  ],
+  "locale/zh-mo.js": [
+    "moment.js"
+  ],
+  "locale/zh-tw.js": [
+    "moment.js"
+  ],
+  "moment.js": [
+    "lib/duration/duration.js",
+    "lib/locale/locale.js",
+    "lib/moment/calendar.js",
+    "lib/moment/moment.js",
+    "lib/units/units.js",
+    "lib/utils/hooks.js",
+    "lib/utils/is-date.js"
+  ],
+  "test/helpers/common-locale.js": [
+    "moment.js",
+    "test/helpers/each-own-prop.js",
+    "test/qunit.js"
+  ],
+  "test/helpers/deprecation-handler.js": [
+    "test/helpers/each.js"
+  ],
+  "test/helpers/dst.js": [
+    "moment.js"
+  ],
+  "test/helpers/each-own-prop.js": [
+    "test/helpers/each.js",
+    "test/helpers/object-keys.js"
+  ],
+  "test/helpers/each.js": [],
+  "test/helpers/has-own-prop.js": [],
+  "test/helpers/object-keys.js": [
+    "test/helpers/has-own-prop.js"
+  ],
+  "test/locale/af.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ar-dz.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ar-kw.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ar-ly.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ar-ma.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ar-ps.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ar-sa.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ar-tn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ar.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/az.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/be.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/bg.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/bm.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/bn-bd.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/bn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/bo.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/br.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/bs.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ca.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/cs.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/cv.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/cy.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/da.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/de-at.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/de-ch.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/de.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/dv.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/el.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/en-au.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/en-ca.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/en-gb.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/en-ie.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/en-il.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/en-in.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/en-nz.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/en-sg.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/en.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/eo.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/es-do.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/es-mx.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/es-us.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/es.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/et.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/eu.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/fa.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/fi.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/fil.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/fo.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/fr-ca.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/fr-ch.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/fr.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/fy.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ga.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/gd.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/gl.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/gom-deva.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/gom-latn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/gu.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/he.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/hi.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/hr.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/hu.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/hy-am.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/id.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/is.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/it-ch.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/it.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ja.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/jv.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ka.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/kk.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/km.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/kn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ko.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ku-kmr.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ku.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ky.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/lb.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/lo.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/lt.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/lv.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/me.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/mi.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/mk.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ml.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/mn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/mr.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ms-my.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ms.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/mt.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/my.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/nb.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ne.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/nl-be.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/nl.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/nn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/oc-lnc.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/pa-in.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/pl.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/pt-br.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/pt.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ro.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ru.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/sd.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/se.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/si.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/sk.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/sl.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/sq.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/sr-cyrl.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/sr.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ss.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/sv.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/sw.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ta.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/te.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/tet.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/tg.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/th.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/tk.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/tl-ph.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/tlh.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/tr.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/tzl.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/tzm-latn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/tzm.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ug-cn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/uk.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/ur.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/uz-latn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/uz.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/vi.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/x-pseudo.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/yo.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/zh-cn.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/zh-hk.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/zh-mo.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/locale/zh-tw.js": [
+    "moment.js",
+    "test/qunit-locale.js",
+    "test/qunit.js"
+  ],
+  "test/moment/add_subtract.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/calendar.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/create.js": [
+    "moment.js",
+    "test/helpers/each-own-prop.js",
+    "test/helpers/has-own-prop.js",
+    "test/qunit.js"
+  ],
+  "test/moment/creation-data.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/days_in_month.js": [
+    "lib/units/month.js",
+    "moment.js",
+    "test/helpers/each.js",
+    "test/qunit.js"
+  ],
+  "test/moment/days_in_year.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/deprecate.js": [
+    "lib/utils/deprecate.js",
+    "test/qunit.js"
+  ],
+  "test/moment/diff.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/duration.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/duration_from_moments.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/duration_invalid.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/format.js": [
+    "moment.js",
+    "test/helpers/each-own-prop.js",
+    "test/qunit.js"
+  ],
+  "test/moment/from_to.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/getters_setters.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/instanceof.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/invalid.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is-leap-year.js": [
+    "lib/utils/is-leap-year.js",
+    "test/helpers/each.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_after.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_array.js": [
+    "lib/utils/is-array.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_before.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_between.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_date.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_moment.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_number.js": [
+    "lib/utils/is-number.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_same.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_same_or_after.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_same_or_before.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/is_valid.js": [
+    "moment.js",
+    "test/helpers/each.js",
+    "test/qunit.js"
+  ],
+  "test/moment/leapyear.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/listers.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/locale.js": [
+    "lib/utils/index-of.js",
+    "moment.js",
+    "test/helpers/each.js",
+    "test/qunit.js"
+  ],
+  "test/moment/locale_inheritance.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/locale_update.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/min_max.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/mutable.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/normalize_units.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/now.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/parsing_flags.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/preparse_postformat.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/quarter.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/relative_time.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/start_end_of.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/string_prototype.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/to_type.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/utc.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/utc_offset.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/week_year.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/weekday.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/weeks.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/weeks_in_year.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/moment/zone_switching.js": [
+    "moment.js",
+    "test/helpers/dst.js",
+    "test/qunit.js"
+  ],
+  "test/moment/zones.js": [
+    "moment.js",
+    "test/qunit.js"
+  ],
+  "test/qunit-locale.js": [
+    "moment.js",
+    "test/helpers/common-locale.js",
+    "test/helpers/deprecation-handler.js",
+    "test/qunit.js"
+  ],
+  "test/qunit.js": [
+    "moment.js",
+    "test/helpers/deprecation-handler.js"
+  ]
+}

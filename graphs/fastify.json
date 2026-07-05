@@ -1,0 +1,124 @@
+{
+  "configValidator.js": [],
+  "contentTypeParser.js": [
+    "errors.js",
+    "symbols.js",
+    "warnings.js"
+  ],
+  "context.js": [
+    "symbols.js"
+  ],
+  "decorate.js": [
+    "errors.js",
+    "symbols.js"
+  ],
+  "error-handler.js": [
+    "error-serializer.js",
+    "errors.js",
+    "schemas.js",
+    "symbols.js",
+    "wrapThenable.js"
+  ],
+  "error-serializer.js": [],
+  "errors.js": [],
+  "fourOhFour.js": [
+    "context.js",
+    "error-handler.js",
+    "errors.js",
+    "hooks.js",
+    "logger-factory.js",
+    "reply.js",
+    "reqIdGenFactory.js",
+    "request.js",
+    "symbols.js"
+  ],
+  "handleRequest.js": [
+    "hooks.js",
+    "symbols.js",
+    "validation.js",
+    "wrapThenable.js"
+  ],
+  "headRoute.js": [],
+  "hooks.js": [
+    "errors.js",
+    "symbols.js"
+  ],
+  "initialConfigValidation.js": [
+    "configValidator.js",
+    "errors.js"
+  ],
+  "logger-factory.js": [
+    "errors.js",
+    "logger-pino.js"
+  ],
+  "logger-pino.js": [
+    "errors.js"
+  ],
+  "noop-set.js": [],
+  "pluginOverride.js": [
+    "contentTypeParser.js",
+    "hooks.js",
+    "pluginUtils.js",
+    "reply.js",
+    "request.js",
+    "schema-controller.js",
+    "symbols.js"
+  ],
+  "pluginUtils.js": [
+    "decorate.js",
+    "errors.js",
+    "symbols.js"
+  ],
+  "reply.js": [
+    "decorate.js",
+    "error-handler.js",
+    "errors.js",
+    "handleRequest.js",
+    "hooks.js",
+    "logger-factory.js",
+    "schemas.js",
+    "symbols.js"
+  ],
+  "reqIdGenFactory.js": [],
+  "request.js": [
+    "decorate.js",
+    "errors.js",
+    "symbols.js"
+  ],
+  "route.js": [
+    "context.js",
+    "error-handler.js",
+    "errors.js",
+    "handleRequest.js",
+    "headRoute.js",
+    "hooks.js",
+    "logger-factory.js",
+    "reqIdGenFactory.js",
+    "schemas.js",
+    "symbols.js",
+    "validation.js"
+  ],
+  "schema-controller.js": [
+    "schemas.js"
+  ],
+  "schemas.js": [
+    "errors.js",
+    "symbols.js"
+  ],
+  "server.js": [
+    "errors.js",
+    "hooks.js",
+    "symbols.js",
+    "warnings.js"
+  ],
+  "symbols.js": [],
+  "validation.js": [
+    "errors.js",
+    "symbols.js",
+    "warnings.js"
+  ],
+  "warnings.js": [],
+  "wrapThenable.js": [
+    "symbols.js"
+  ]
+}

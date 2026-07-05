@@ -1,0 +1,23 @@
+{
+  "index.d.ts": [
+    "vendor/ansi-styles/index.d.ts",
+    "vendor/supports-color/index.d.ts"
+  ],
+  "index.js": [
+    "utilities.js",
+    "vendor/ansi-styles/index.js",
+    "vendor/supports-color/index.js"
+  ],
+  "index.test-d.ts": [
+    "index.d.ts"
+  ],
+  "utilities.js": [],
+  "vendor/ansi-styles/index.d.ts": [],
+  "vendor/ansi-styles/index.js": [],
+  "vendor/supports-color/browser.d.ts": [
+    "vendor/supports-color/index.d.ts"
+  ],
+  "vendor/supports-color/browser.js": [],
+  "vendor/supports-color/index.d.ts": [],
+  "vendor/supports-color/index.js": []
+}
